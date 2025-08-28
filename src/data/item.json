@@ -1,0 +1,202 @@
+[
+    {
+        "id": 1,
+        "name": "Bánh mì bò sốt vang",
+        "price": 20,
+        "imgUrl": "/imgs/banhmibosotvang.jpg",
+        "category": "bánh mì",
+        "description": "Bánh mì giòn kèm bò sốt vang thơm đậm đà, ăn no bụng."
+    },
+    {
+        "id": 2,
+        "name": "Bánh mì pate",
+        "price": 12,
+        "imgUrl": "/imgs/banhmipate.jpg",
+        "category": "bánh mì",
+        "description": "Bánh mì giòn rụm với lớp pate béo ngậy và rau thơm."
+    },
+    {
+        "id": 3,
+        "name": "Bánh mì thịt nướng",
+        "price": 18,
+        "imgUrl": "/imgs/banhmithitnuong.jpg",
+        "category": "bánh mì",
+        "description": "Bánh mì kẹp thịt nướng nóng hổi, đậm đà, kèm rau sống tươi mát."
+    },
+    {
+        "id": 4,
+        "name": "Bánh mì trứng",
+        "price": 15,
+        "imgUrl": "/imgs/banhmitrung.jpg",
+        "category": "bánh mì",
+        "description": "Bánh mì kẹp trứng ốp la nóng hổi, đơn giản mà ngon."
+    },
+    {
+        "id": 5,
+        "name": "Bún bò Huế",
+        "price": 30,
+        "imgUrl": "/imgs/bunbohue.jpg",
+        "category": "bún",
+        "description": "Bún bò Huế đậm vị, nước lèo cay nhẹ, ăn kèm rau sống."
+    },
+    {
+        "id": 6,
+        "name": "Bún cá",
+        "price": 25,
+        "imgUrl": "/imgs/bunca.jpg",
+        "category": "bún",
+        "description": "Bún tươi với cá chiên vàng, nước dùng thanh mát."
+    },
+    {
+        "id": 7,
+        "name": "Bún chả",
+        "price": 20,
+        "imgUrl": "/imgs/buncha.jpg",
+        "category": "bún",
+        "description": "Món bún truyền thống với thịt nướng thơm lừng và nước mắm pha chua ngọt."
+    },
+    {
+        "id": 8,
+        "name": "Bún đậu mắm tôm",
+        "price": 25,
+        "imgUrl": "/imgs/bundaumamtom.jpg",
+        "category": "bún",
+        "description": "Đặc sản miền Bắc với bún tươi, đậu chiên giòn và mắm tôm đặc trưng."
+    },
+    {
+        "id": 9,
+        "name": "Bún riêu cua",
+        "price": 22,
+        "imgUrl": "/imgs/bunrieucua.jpg",
+        "category": "bún",
+        "description": "Bún riêu cua đồng thanh mát, ăn kèm rau sống."
+    },
+    {
+        "id": 10,
+        "name": "Bún thịt nướng",
+        "price": 20,
+        "imgUrl": "/imgs/bunthitnuong.jpg",
+        "category": "bún",
+        "description": "Bún tươi ăn kèm thịt nướng, chả giò và nước mắm chua ngọt."
+    },
+    {
+        "id": 11,
+        "name": "Kem dừa",
+        "price": 10,
+        "imgUrl": "/imgs/kemdua.jpg",
+        "category": "kem",
+        "description": "Kem mát lạnh vị dừa béo, thơm ngon, ăn kèm dừa nạo."
+    },
+    {
+        "id": 12,
+        "name": "Kem socola",
+        "price": 8,
+        "imgUrl": "/imgs/kemsocola.jpg",
+        "category": "kem",
+        "description": "Kem lạnh vị socola đậm đà, tan chảy trong miệng."
+    },
+    {
+        "id": 13,
+        "name": "Kem trà xanh",
+        "price": 9,
+        "imgUrl": "/imgs/kemtraxanh.jpg",
+        "category": "kem",
+        "description": "Kem vị matcha thanh mát, nhẹ nhàng, phù hợp ngày hè."
+    },
+    {
+        "id": 14,
+        "name": "Kem vani",
+        "price": 8,
+        "imgUrl": "/imgs/kemvani.jpg",
+        "category": "kem",
+        "description": "Kem vị vani ngọt dịu, mềm mịn."
+    },
+    {
+        "id": 15,
+        "name": "Phở bò sốt vang",
+        "price": 30,
+        "imgUrl": "/imgs/phobosotvang.jpg",
+        "category": "phở",
+        "description": "Phở bò kèm sốt vang đậm đà, thơm mùi thảo mộc."
+    },
+    {
+        "id": 16,
+        "name": "Phở gà ta",
+        "price": 25,
+        "imgUrl": "/imgs/phogata.jpg",
+        "category": "phở",
+        "description": "Phở gà ta thơm ngon, thịt gà săn chắc."
+    },
+    {
+        "id": 17,
+        "name": "Phở gà trộn",
+        "price": 25,
+        "imgUrl": "/imgs/phogatron.jpg",
+        "category": "phở",
+        "description": "Phở gà trộn khô, đậm đà hương vị."
+    },
+    {
+        "id": 18,
+        "name": "Phở gà xé",
+        "price": 22,
+        "imgUrl": "/imgs/phogaxe.jpg",
+        "category": "phở",
+        "description": "Phở gà xé thanh mát, nhẹ nhàng."
+    },
+    {
+        "id": 19,
+        "name": "Trà đào cam sả",
+        "price": 15,
+        "imgUrl": "/imgs/tradaocamsa.jpg",
+        "category": "trà",
+        "description": "Trà đào mát lạnh kết hợp cam sả thơm lừng."
+    },
+    {
+        "id": 20,
+        "name": "Trà mận",
+        "price": 6,
+        "imgUrl": "/imgs/traman.jpg",
+        "category": "trà",
+        "description": "Trà trái cây chua ngọt với hương vị mận tươi mát lạnh."
+    },
+    {
+        "id": 21,
+        "name": "Trà tắc",
+        "price": 5,
+        "imgUrl": "/imgs/tratac.jpg",
+        "category": "trà",
+        "description": "Trà tắc mát lạnh, chua nhẹ từ tắc tươi, cực kỳ giải khát."
+    },
+    {
+        "id": 22,
+        "name": "Xôi bắp",
+        "price": 12,
+        "imgUrl": "/imgs/xoibap.jpg",
+        "category": "xôi",
+        "description": "Xôi bắp thơm ngon, dẻo mềm."
+    },
+    {
+        "id": 23,
+        "name": "Xôi gà",
+        "price": 20,
+        "imgUrl": "/imgs/xoiga.jpg",
+        "category": "xôi",
+        "description": "Xôi nếp dẻo ăn kèm gà xé và nước mỡ hành."
+    },
+    {
+        "id": 24,
+        "name": "Xôi lạc",
+        "price": 14,
+        "imgUrl": "/imgs/xoilac.jpg",
+        "category": "xôi",
+        "description": "Xôi nếp dẻo thơm kết hợp lạc rang bùi béo, đơn giản mà ngon."
+    },
+    {
+        "id": 25,
+        "name": "Xôi xéo",
+        "price": 15,
+        "imgUrl": "/imgs/xoixeo.jpg",
+        "category": "xôi",
+        "description": "Xôi nếp dẻo, ăn kèm đậu xanh nghiền và hành phi vàng ruộm."
+    }
+]

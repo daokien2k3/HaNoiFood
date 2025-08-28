@@ -1,0 +1,121 @@
+/* Thẻ sản phẩm */
+.store-card {
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 2px solid #d8cccc;
+    transition: all 0.2s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.store-card:hover {
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    transform: translateY(-2px);
+}
+
+/* Ảnh sản phẩm */
+.store-card-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* Thông tin sản phẩm */
+.store-card-body {
+    padding: 10px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.store-card-title {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.store-item-name {
+    font-size: 18px;
+    font-weight: 550;
+    color: #333;
+    line-height: 1.4;
+}
+
+.store-item-price {
+    font-size: 16px;
+    font-weight: bold;
+    color: #ee4d2d;
+    margin-bottom: 10px;
+}
+
+/* Nút thêm vào giỏ */
+.btn.full-width {
+    background: #ee4d2d;
+    color: white;
+    border: none;
+    padding: 8px;
+    font-size: 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.2s ease;
+}
+
+.btn.full-width:hover {
+    background: #d7391e;
+}
+
+/* Nút tăng giảm số lượng */
+.cart-controls {
+    display: flex;
+    justify-content: center;
+}
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.quantity-controls button {
+    width: 28px;
+    height: 28px;
+    background: #fff;
+    border: 1px solid #ddd;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    transition: all 0.2s ease;
+}
+
+.quantity-controls button:hover {
+    background: #f5f5f5;
+}
+
+.quantity-controls button:first-child {
+    background-color: #f06147;
+    color: white;
+}
+
+.quantity-controls button:first-child:hover {
+    background-color: #ff3a17;
+}
+
+.quantity-controls button:last-child {
+    background-color: #4fc753;
+    color: white;
+}
+
+.quantity-controls button:last-child:hover {
+    background-color: #2bcf31;
+}
+
+.quantity-text {
+    font-size: 14px;
+    min-width: 20px;
+    text-align: center;
+}

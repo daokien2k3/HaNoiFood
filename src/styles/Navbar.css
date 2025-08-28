@@ -1,0 +1,165 @@
+/* Navbar.css */
+
+/* Tổng thể navbar */
+.navbar {
+    background-color: #ffffff;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    font-family: Arial, sans-serif;
+}
+
+/* Container căn giữa nội dung */
+.navbar .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Logo */
+.logo img {
+    height: 60px;
+    width: auto;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.logo img:hover {
+    transform: scale(1.05);
+}
+
+/* Menu bên trái */
+.nav-left {
+    display: flex;
+    gap: 40px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #333;
+    font-size: 20px;
+    padding: 6px 0;
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+    color: #ff6600;
+}
+
+.nav-link.active {
+    color: #ff6600;
+    font-weight: bold;
+}
+
+/* Bên phải */
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Nút giỏ hàng */
+.cart-btn {
+    position: relative;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 22px;
+    color: #333;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+}
+
+.cart-btn svg {
+    width: 24px;
+    height: 24px;
+}
+
+.cart-btn:hover {
+    color: #ff6600;
+}
+
+/* Badge số lượng */
+.cart-badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: #ff6600;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 50%;
+    padding: 2px 6px;
+}
+
+/* Link login */
+.login-link {
+    text-decoration: none;
+    color: #ff6600;
+    font-weight: bold;
+}
+
+.login-link:hover {
+    text-decoration: underline;
+}
+
+/* Avatar người dùng */
+.user-menu {
+    position: relative;
+}
+
+.user-avatar {
+    width: 35px;
+    height: 35px;
+    background-color: #ff6600;
+    color: white;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* Dropdown */
+.dropdown {
+    position: absolute;
+    top: 45px;
+    right: 0;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    min-width: 150px;
+    overflow: hidden;
+    animation: fadeIn 0.2s ease;
+    margin-top: -10px;
+}
+
+.dropdown div {
+    padding: 10px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.dropdown div:hover {
+    background-color: #f8f8f8;
+}
+
+/* Hiệu ứng dropdown */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
